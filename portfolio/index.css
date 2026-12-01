@@ -13,6 +13,7 @@ body {
 .section-heading {
   text-align: left;
   margin-bottom: 4px;
+  color: orange;
 }
 
 .section-content {
