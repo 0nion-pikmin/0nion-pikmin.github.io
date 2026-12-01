@@ -20,11 +20,13 @@ body {
 .section-heading {
   text-align: left;
   margin-bottom: 4px;
+  margin-top: 0.5em;
   color: #0066ff;  /* blue */
 }
 
 .section-content {
   margin-top: 0;
+  margin-bottom: 0.5em;
 }
 
 /* Table */
