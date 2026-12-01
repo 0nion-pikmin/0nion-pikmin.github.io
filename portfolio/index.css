@@ -10,13 +10,19 @@ body {
   width: 50%;
 }
 
-.section-title {
+
+/* Project title: 
+Example: Netsim */
+.section-title {   
   text-align: center;
   font-size: 20px;
-  /* margin-bottom: 4px; */
+  margin-top: 1.25em;  /* increases 1em by 25% */
+  margin-bottom: 2px;  /* decreases 4px by 50% */
   color: #ff6600;  /* dark orange */
 }
 
+/* Heading
+Example: Description */
 .section-heading {
   text-align: left;
   margin-bottom: 4px;
