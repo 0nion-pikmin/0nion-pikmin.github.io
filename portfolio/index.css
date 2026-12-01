@@ -11,6 +11,15 @@ body {
 }
 
 
+/* Section name: 
+Resume */
+.section-name {   
+  text-align: center;
+  font-size: 30px;
+  margin-top: 1.25em;  /* increases 1em by 25% */
+  color: #666699;  /* purple blue */
+}
+
 /* Project title: 
 Example: Netsim */
 .section-title {   
