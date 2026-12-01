@@ -10,6 +10,15 @@ body {
   width: 50%;
 }
 
+.section-heading {
+  text-align: left;
+  margin-bottom: 4px;
+}
+
+.section-content {
+  margin-top: 0;
+}
+
 /* Table */
 table, th, td {
   border:1px solid black;
